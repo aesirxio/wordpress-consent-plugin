@@ -27,6 +27,7 @@ use AesirxAnalytics\Migrator\MigratorMysql;
 
 require_once plugin_dir_path(__FILE__) . 'vendor/autoload.php';
 require_once plugin_dir_path(__FILE__) . 'includes/settings.php';
+require_once plugin_dir_path(__FILE__) . 'includes/phase3-bridge.php';
 
 
 include_once(ABSPATH . 'wp-admin/includes/plugin.php');
